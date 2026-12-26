@@ -1,6 +1,6 @@
 cask "simplelog" do
-  version "2.3.1"
-  sha256 "792e49751f7c2d887055074297203d4a919ec941c9954b2f591a78a33456d1f2"
+  version "2.3.2"
+  sha256 "feaa527c0fd6fa1c2a4d779385d1a6c05a5e86f2889791200116589651d759b7"
 
   url "https://github.com/simple-log-app/simplelog/releases/download/v#{version}/SimpleLog-macOS-arm64.dmg"
   name "SimpleLog"
